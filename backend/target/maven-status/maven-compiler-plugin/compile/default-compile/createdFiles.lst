@@ -1,0 +1,6 @@
+com/interactivetodo/model/Todo.class
+com/interactivetodo/service/TodoService.class
+com/interactivetodo/config/WebConfig.class
+com/interactivetodo/InteractiveTodoApplication.class
+com/interactivetodo/repository/TodoRepository.class
+com/interactivetodo/controller/TodoController.class
